@@ -34,7 +34,6 @@ export default function Page() {
       setCardSection(res.data['cardSection']);
       setGeralRequest(res.data['general']);
       setChartData(res.data['chart']);
-      console.log(res.data['chart']);
     }
     fetchData()
   }, [])

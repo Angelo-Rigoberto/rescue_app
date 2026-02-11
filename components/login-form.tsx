@@ -86,9 +86,9 @@ export function LoginForm({
               </Field>
               <Field>
                 <Button type="submit" disabled={loading} className="bg">{loading? (<Spinner className="w-4 h-4"/>) : "Login"}</Button>
-                <FieldDescription className="text-center">
+                {/* <FieldDescription className="text-center">
                   Don&apos;t have an account? <a href="#">Sign up</a>
-                </FieldDescription>
+                </FieldDescription> */}
               </Field>
             </FieldGroup>
           </form>

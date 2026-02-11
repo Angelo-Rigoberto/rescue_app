@@ -66,8 +66,7 @@ export async function GET(req: NextRequest){
                 title: "Todas as solicitações",
                 value: requests.length,
                 average: 0,
-            }
-            console.log("Dados dashboard:", {requests, cardSection: result, general: all, chart: chartData});
+            };
         return NextResponse.json({
             data: requests.map(r => ({
                 ...r,
